@@ -1,6 +1,6 @@
-# 🚗 Driver Drowsiness Detection System
+# Driver Drowsiness Detection System
 
-## 📌 Project Overview
+##  Project Overview
 
 Driver drowsiness is one of the major causes of road accidents worldwide. This project aims to detect driver fatigue and drowsiness in real time using Computer Vision techniques. The system continuously monitors the driver's eye movements through a webcam and triggers an alert sound when signs of drowsiness are detected.
 
@@ -8,7 +8,7 @@ The project uses Python, OpenCV, Dlib, and facial landmark detection techniques 
 
 ---
 
-# 🎯 Objectives
+# Objectives
 
 * Detect driver drowsiness in real time
 * Reduce accidents caused by fatigue
@@ -18,7 +18,7 @@ The project uses Python, OpenCV, Dlib, and facial landmark detection techniques 
 
 ---
 
-# 🛠️ Technologies Used
+#  Technologies Used
 
 | Technology | Purpose                            |
 | ---------- | ---------------------------------- |
@@ -31,7 +31,7 @@ The project uses Python, OpenCV, Dlib, and facial landmark detection techniques 
 
 ---
 
-# 📂 Project Structure
+#  Project Structure
 
 ```bash
 Driver-Drowsiness-Detection/
@@ -46,7 +46,7 @@ Driver-Drowsiness-Detection/
 
 ---
 
-# ⚙️ Installation Process
+#  Installation Process
 
 
 ## Step 1: Open Project Folder
@@ -63,7 +63,7 @@ pip install -r requirements.txt
 
 ---
 
-# 📦 Required Libraries
+#  Required Libraries
 
 ```txt
 opencv-python
@@ -76,7 +76,7 @@ numpy
 
 ---
 
-# 📥 Download Shape Predictor File
+#  Download Shape Predictor File
 
 Download the facial landmark predictor file from:
 
@@ -92,7 +92,7 @@ inside the project folder.
 
 ---
 
-# ▶️ Run the Project
+#  Run the Project
 
 ```bash
 python drowsiness_detector.py
@@ -100,7 +100,7 @@ python drowsiness_detector.py
 
 ---
 
-# 🧠 Working Principle
+#  Working Principle
 
 1. Webcam captures live video frames
 2. Face is detected using Dlib
@@ -114,7 +114,7 @@ python drowsiness_detector.py
 
 ---
 
-# 👁️ Eye Aspect Ratio Formula
+#  Eye Aspect Ratio Formula
 
 EAR = (||p2-p6|| + ||p3-p5||) / (2 ||p1-p4||)
 
@@ -127,7 +127,7 @@ A low EAR value indicates closed eyes.
 
 ---
 
-# 📸 Output Screenshots
+#  Output Screenshots
 
 ## Open Eyes Detection
 
@@ -143,18 +143,18 @@ A low EAR value indicates closed eyes.
 
 ---
 
-# 🔔 Features
+#  Features
 
-✅ Real-time eye tracking
-✅ Facial landmark detection
-✅ Drowsiness alert system
-✅ Alarm sound notification
-✅ Webcam-based monitoring
-✅ Lightweight and efficient system
+Real-time eye tracking
+Facial landmark detection
+Drowsiness alert system
+Alarm sound notification
+Webcam-based monitoring
+Lightweight and efficient system
 
 ---
 
-# 💻 Hardware Requirements
+#  Hardware Requirements
 
 * Laptop/Desktop
 * Webcam
@@ -162,7 +162,7 @@ A low EAR value indicates closed eyes.
 
 ---
 
-# 📋 Software Requirements
+#  Software Requirements
 
 * Python 3.x
 * VS Code / PyCharm
@@ -170,7 +170,7 @@ A low EAR value indicates closed eyes.
 
 ---
 
-# 🚀 Future Enhancements
+#  Future Enhancements
 
 * Yawning detection
 * Mobile notification system
@@ -181,7 +181,7 @@ A low EAR value indicates closed eyes.
 
 ---
 
-# 📊 Applications
+#  Applications
 
 * Smart vehicles
 * Driver safety systems
@@ -191,7 +191,7 @@ A low EAR value indicates closed eyes.
 
 ---
 
-# ✅ Advantages
+#  Advantages
 
 * Improves road safety
 * Reduces accident risks
@@ -201,7 +201,7 @@ A low EAR value indicates closed eyes.
 
 ---
 
-# ⚠️ Limitations
+#  Limitations
 
 * Requires proper lighting
 * Webcam quality affects performance
@@ -209,7 +209,7 @@ A low EAR value indicates closed eyes.
 
 ---
 
-# 📚 References
+#  References
 
 1. OpenCV Documentation
    [https://opencv.org/](https://opencv.org/)
@@ -225,7 +225,7 @@ A low EAR value indicates closed eyes.
 
 ---
 
-# 👩‍💻 Authors
+#  Authors
 
 * A. Ramya Sri
 * P. Swetha
@@ -235,7 +235,7 @@ Mahatma Gandhi Institute of Technology
 
 ---
 
-# 📌 Conclusion
+#  Conclusion
 
 The Driver Drowsiness Detection System successfully detects driver fatigue using Computer Vision and facial landmark analysis. By monitoring eye movements in real time and triggering alerts during drowsiness, the system helps improve road safety and reduce accidents caused by driver fatigue.
 
